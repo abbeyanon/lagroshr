@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-13 09:43:15.880801",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "appraisal_period",
+  "employee",
+  "manager",
+  "leadership_rating",
+  "communication_rating",
+  "support_rating",
+  "column_break_fsro",
+  "comments",
+  "anonymous",
+  "date"
+ ],
+ "fields": [
+  {
+   "fieldname": "appraisal_period",
+   "fieldtype": "Data",
+   "label": "Appraisal Period"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "manager",
+   "fieldtype": "Link",
+   "label": "Manager",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "leadership_rating",
+   "fieldtype": "Select",
+   "label": "Leadership Rating",
+   "options": "1\n2\n3\n4\n5"
+  },
+  {
+   "fieldname": "communication_rating",
+   "fieldtype": "Select",
+   "label": "Communication Rating",
+   "options": "1\n2\n3\n4\n5"
+  },
+  {
+   "fieldname": "support_rating",
+   "fieldtype": "Select",
+   "label": "Support Rating",
+   "options": "1\n2\n3\n4\n5"
+  },
+  {
+   "fieldname": "column_break_fsro",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comments",
+   "fieldtype": "Small Text",
+   "label": "Comments"
+  },
+  {
+   "default": "0",
+   "fieldname": "anonymous",
+   "fieldtype": "Check",
+   "label": "Anonymous"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-13 10:16:00.663048",
+ "modified_by": "Administrator",
+ "module": "Lagroshr",
+ "name": "Manager Appraisal",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Employee"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Manager"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

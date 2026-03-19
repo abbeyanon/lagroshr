@@ -1,0 +1,13 @@
+{
+  "name": "lagroshr",
+  "version": "0.0.1",
+  "description": "Employee and Manager Recognition App",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Building lagroshr assets'",
+    "dev": "echo 'Development mode'"
+  },
+  "author": "Abbey",
+  "license": "MIT",
+  "private": true
+}

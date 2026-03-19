@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "ER-.####",
+ "creation": "2026-03-16 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "recognition_title",
+  "recognized_employee",
+  "recognized_by",
+  "department",
+  "column_break_1",
+  "achievement_description",
+  "recognition_category",
+  "recognition_date",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "recognition_title",
+   "fieldtype": "Data",
+   "label": "Recognition Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "recognized_employee",
+   "fieldtype": "Link",
+   "label": "Recognized Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "recognized_by",
+   "fieldtype": "Link",
+   "label": "Recognized By",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department",
+   "fetch_from": "recognized_employee.department"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "achievement_description",
+   "fieldtype": "Small Text",
+   "label": "Achievement Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "recognition_category",
+   "fieldtype": "Link",
+   "label": "Recognition Category",
+   "options": "Recognition Category"
+  },
+  {
+   "fieldname": "recognition_date",
+   "fieldtype": "Date",
+   "label": "Recognition Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nPublished",
+   "default": "Draft"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-16 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Lagroshr",
+ "name": "Employee Recognition",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "recognition_title",
+ "track_changes": 1
+}

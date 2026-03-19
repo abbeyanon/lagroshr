@@ -1,0 +1,71 @@
+/* GLOBAL BACKGROUND COLOR */
+:root {
+  --lagros-bg: #4a90e2;
+}
+
+/* WHOLE WEBSITE */
+html,
+body {
+  background: var(--lagros-bg) !important;
+}
+
+/* MAIN DESK STRUCTURE */
+.page-container,
+.page-content,
+.layout-main,
+.layout-main-section,
+.main-section,
+.desk-page,
+.desk-body {
+  background: var(--lagros-bg) !important;
+}
+
+/* SIDEBAR */
+.standard-sidebar,
+.standard-sidebar-section {
+  background: var(--lagros-bg) !important;
+}
+
+/* NAVBAR */
+.navbar,
+.page-head {
+  background: var(--lagros-bg) !important;
+}
+
+/* WORKSPACE */
+.workspace-body,
+.workspace-section,
+.workspace-main-section {
+  background: var(--lagros-bg) !important;
+}
+
+/* FORMS */
+.form-page,
+.form-layout,
+.form-dashboard-section,
+.section-body {
+  background: var(--lagros-bg) !important;
+}
+
+/* REPORTS */
+.report-wrapper,
+.datatable,
+.grid-body {
+  background: var(--lagros-bg) !important;
+}
+
+/* CARDS */
+.card,
+.workspace-card,
+.widget,
+.widget-body {
+  background: white !important;
+  border-radius: 10px;
+  border: 1px solid #d6e0f5;
+}
+
+/* TABLES */
+.table,
+.grid-heading-row {
+  background: white !important;
+}
