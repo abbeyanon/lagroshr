@@ -25,11 +25,11 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-app_include_css = "/assets/lagroshr/css/lagroshr_theme.css"
+app_include_css = "/assets/lagroshr/css/lagros_theme.css"
 # app_include_js = "/assets/lagroshr/js/lagroshr.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/lagroshr/css/lagroshr.css"
+web_include_css = "/assets/lagroshr/css/lagros_theme.css"
 # web_include_js = "/assets/lagroshr/js/lagroshr.js"
 
 # include custom scss in every website theme (without file extension ".scss")

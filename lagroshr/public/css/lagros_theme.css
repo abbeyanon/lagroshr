@@ -1,71 +1,240 @@
-/* GLOBAL BACKGROUND COLOR */
-:root {
-  --lagros-bg: #4a90e2;
+/* ==========================================================================
+   Lagros theme — blue & orange
+   Blue carries structure (navbar, links, active states, focus);
+   orange carries action (primary buttons, highlights, checked controls).
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+	--lagros-blue-900: #0a2f6b;
+	--lagros-blue-700: #0d47a1;
+	--lagros-blue-600: #1565c0;
+	--lagros-blue-100: #e3edfb;
+	--lagros-blue-50: #f3f7fd;
+	--lagros-orange-700: #d35400;
+	--lagros-orange-600: #e8690b;
+	--lagros-orange-500: #f57c00;
+	--lagros-orange-100: #fff0e0;
+
+	/* Frappe theme variables */
+	--primary: var(--lagros-blue-700);
+	--primary-color: var(--lagros-blue-700);
+	--btn-primary: var(--lagros-orange-500);
+	--border-primary: var(--lagros-blue-700);
+	--bg-color: var(--lagros-blue-50);
+	--sidebar-select-color: var(--lagros-blue-100);
+	--highlight-color: var(--lagros-blue-50);
+	--subtle-accent: var(--lagros-blue-50);
+	--focus-default: 0 0 0 2px rgba(13, 71, 161, 0.25);
+	--checkbox-color: var(--lagros-orange-500);
+	--switch-bg: var(--lagros-orange-500);
 }
 
-/* WHOLE WEBSITE */
-html,
-body {
-  background: var(--lagros-bg) !important;
+[data-theme="dark"] {
+	--lagros-blue-900: #0a2f6b;
+	--lagros-blue-700: #4f8fe8;
+	--lagros-blue-600: #6aa2ee;
+	--lagros-blue-100: rgba(79, 143, 232, 0.18);
+	--lagros-orange-700: #ff8f2e;
+	--lagros-orange-600: #ff8a1f;
+	--lagros-orange-500: #f57c00;
+	--lagros-orange-100: rgba(245, 124, 0, 0.18);
+
+	--primary: var(--lagros-blue-700);
+	--primary-color: var(--lagros-blue-700);
+	--btn-primary: var(--lagros-orange-500);
+	--sidebar-select-color: var(--lagros-blue-100);
+	--checkbox-color: var(--lagros-orange-500);
 }
 
-/* MAIN DESK STRUCTURE */
-.page-container,
-.page-content,
-.layout-main,
-.layout-main-section,
-.main-section,
-.desk-page,
-.desk-body {
-  background: var(--lagros-bg) !important;
+/* ---------- Navbar ---------- */
+.navbar {
+	background: linear-gradient(90deg, var(--lagros-blue-900), #0d47a1 60%, #1565c0) !important;
+	border-bottom: 3px solid var(--lagros-orange-500) !important;
+}
+.navbar .navbar-brand,
+.navbar .navbar-nav > .nav-item > .nav-link,
+.navbar #navbar-breadcrumbs a,
+.navbar #navbar-breadcrumbs li,
+.navbar .vertical-bar {
+	color: #fff !important;
+}
+.navbar #navbar-breadcrumbs li a::before,
+.navbar #navbar-breadcrumbs li::before {
+	color: rgba(255, 255, 255, 0.6) !important;
+}
+.navbar .navbar-nav > .nav-item > .nav-link .icon,
+.navbar .navbar-nav > .nav-item > .nav-link .es-icon,
+.navbar .navbar-home .icon,
+.navbar .search-bar .search-icon .icon {
+	--icon-stroke: #fff;
+	color: #fff;
+}
+.navbar .search-bar .form-control {
+	background: rgba(255, 255, 255, 0.14) !important;
+	color: #fff !important;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.navbar .search-bar .form-control::placeholder {
+	color: rgba(255, 255, 255, 0.75) !important;
+}
+.navbar .search-bar .form-control:focus {
+	background: #fff !important;
+	color: var(--text-color) !important;
+}
+.navbar .search-bar .form-control:focus::placeholder {
+	color: var(--text-muted) !important;
+}
+.navbar .avatar-frame,
+.navbar .avatar .standard-image {
+	box-shadow: 0 0 0 2px var(--lagros-orange-500);
+}
+/* dropdowns that open from the navbar keep normal colours */
+.navbar .dropdown-menu,
+.navbar .dropdown-menu * {
+	--icon-stroke: var(--gray-800);
 }
 
-/* SIDEBAR */
-.standard-sidebar,
-.standard-sidebar-section {
-  background: var(--lagros-bg) !important;
+/* ---------- Buttons ---------- */
+.btn-primary,
+.btn.btn-primary {
+	background-color: var(--lagros-orange-500) !important;
+	border-color: var(--lagros-orange-500) !important;
+	color: #fff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn.btn-primary:not(:disabled):not(.disabled):active {
+	background-color: var(--lagros-orange-700) !important;
+	border-color: var(--lagros-orange-700) !important;
+	color: #fff !important;
+}
+.btn-primary .icon,
+.btn-primary .es-icon {
+	--icon-stroke: #fff;
+}
+.btn-secondary:hover,
+.btn-default:hover {
+	border-color: var(--lagros-blue-600);
 }
 
-/* NAVBAR */
-.navbar,
+/* ---------- Links ---------- */
+.page-container a:not(.btn):not(.dropdown-item):not(.indicator-pill):not(.item-anchor):not(.list-row a):hover,
+.form-control-static a,
+.like-disabled-input a,
+.frappe-control a.control-value:hover {
+	color: var(--lagros-blue-600);
+}
+.list-row .level-item.bold a,
+.list-row-col .ellipsis a {
+	color: var(--lagros-blue-700);
+}
+
+/* ---------- Sidebar ---------- */
+.desk-sidebar .standard-sidebar-item.selected,
+.standard-sidebar .standard-sidebar-item.selected,
+.sidebar-item-container .standard-sidebar-item.selected {
+	background: var(--lagros-blue-100) !important;
+	box-shadow: inset 3px 0 0 var(--lagros-orange-500);
+}
+.desk-sidebar .standard-sidebar-item.selected .sidebar-item-label,
+.standard-sidebar .standard-sidebar-item.selected .sidebar-item-label {
+	color: var(--lagros-blue-700) !important;
+	font-weight: 600;
+}
+.desk-sidebar .standard-sidebar-item.selected .sidebar-item-icon .icon {
+	--icon-stroke: var(--lagros-orange-500);
+}
+.desk-sidebar .standard-sidebar-item:hover,
+.standard-sidebar .standard-sidebar-item:hover {
+	background: var(--lagros-blue-50);
+}
+.standard-sidebar-label,
+.sidebar-label {
+	color: var(--lagros-blue-700);
+}
+
+/* ---------- Page head ---------- */
 .page-head {
-  background: var(--lagros-bg) !important;
+	border-bottom: 1px solid var(--lagros-blue-100);
+}
+.page-head .page-title .title-text {
+	color: var(--lagros-blue-900);
+}
+[data-theme="dark"] .page-head .page-title .title-text {
+	color: var(--text-color);
 }
 
-/* WORKSPACE */
-.workspace-body,
-.workspace-section,
-.workspace-main-section {
-  background: var(--lagros-bg) !important;
+/* ---------- Workspace ---------- */
+.workspace-skeleton .ce-header,
+.layout-main-section .ce-block .ce-header,
+.widget .widget-head .widget-title {
+	color: var(--lagros-blue-700);
+}
+.widget.shortcut-widget-box:hover,
+.widget.links-widget-box .link-item:hover {
+	border-color: var(--lagros-orange-500);
+}
+.widget.shortcut-widget-box .widget-title .icon,
+.widget.links-widget-box .link-item .icon {
+	--icon-stroke: var(--lagros-blue-700);
+}
+.widget.number-widget-box .widget-content .number {
+	color: var(--lagros-blue-700);
+}
+.widget {
+	border-top: 3px solid transparent;
+	transition: border-color 0.15s ease;
+}
+.widget.number-widget-box,
+.widget.dashboard-widget-box {
+	border-top-color: var(--lagros-orange-500);
 }
 
-/* FORMS */
-.form-page,
-.form-layout,
-.form-dashboard-section,
-.section-body {
-  background: var(--lagros-bg) !important;
+/* ---------- Forms & controls ---------- */
+.form-tabs-list .nav-link.active {
+	color: var(--lagros-blue-700) !important;
+	border-bottom-color: var(--lagros-orange-500) !important;
+}
+.form-section .section-head {
+	color: var(--lagros-blue-700);
+}
+input[type="checkbox"]:checked,
+.list-row-checkbox:checked {
+	background-color: var(--lagros-orange-500) !important;
+	border-color: var(--lagros-orange-500) !important;
+}
+.form-control:focus,
+.awesomplete input:focus {
+	box-shadow: 0 0 0 2px rgba(13, 71, 161, 0.25) !important;
 }
 
-/* REPORTS */
-.report-wrapper,
-.datatable,
-.grid-body {
-  background: var(--lagros-bg) !important;
+/* ---------- Lists / reports ---------- */
+.list-row:hover,
+.list-row-head + .list-row:hover {
+	background-color: var(--lagros-blue-50);
+}
+.list-paging-area .btn-paging.btn-info,
+.filter-selector .filter-button.btn-primary-light,
+.filter-x-button {
+	color: var(--lagros-orange-700);
+}
+.btn-primary-light {
+	background-color: var(--lagros-orange-100) !important;
+	color: var(--lagros-orange-700) !important;
 }
 
-/* CARDS */
-.card,
-.workspace-card,
-.widget,
-.widget-body {
-  background: white !important;
-  border-radius: 10px;
-  border: 1px solid #d6e0f5;
+/* ---------- Login / web pages ---------- */
+.page-card-head .indicator,
+.for-login .page-card-head h4 {
+	color: var(--lagros-blue-700);
 }
-
-/* TABLES */
-.table,
-.grid-heading-row {
-  background: white !important;
+.for-login .btn-login,
+.for-forgot .btn-forgot,
+.web-footer {
+	--icon-stroke: #fff;
+}
+.web-footer {
+	border-top: 3px solid var(--lagros-orange-500);
 }
