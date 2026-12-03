@@ -1,5 +1,4 @@
 {
- "app": "Lagroshr",
  "charts": [],
  "content": "[{\"id\":\"kwVogQcOYr\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">RECOGNITION</span>\",\"col\":12}},{\"id\":\"uYLSYC7zxX\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Recognition Category\",\"col\":3}},{\"id\":\"PlkuA1heuX\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Recognition Leaderboard\",\"col\":3}},{\"id\":\"--N3oRCVIa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Manager Feedback Summary\",\"col\":3}},{\"id\":\"rvc1-fTOrB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Recognition\",\"col\":3}},{\"id\":\"OeqTJ75rMR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Manager Appraisal\",\"col\":3}},{\"id\":\"PBFQCy6O-_\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Recognition Feedback\",\"col\":3}}]",
  "creation": "2026-03-13 12:11:07.865670",
@@ -11,11 +10,10 @@
  "icon": "dialpad",
  "idx": 0,
  "indicator_color": "green",
- "is_hidden": 0,
+ "is_hidden": 1,
  "label": "RECOGNITION HR",
- "link_type": "DocType",
  "links": [],
- "modified": "2026-03-19 17:45:07.682683",
+ "modified": "2026-12-02 12:58:39.821887",
  "modified_by": "Administrator",
  "module": "Lagroshr",
  "name": "RECOGNITION HR",
@@ -76,6 +74,5 @@
    "type": "DocType"
   }
  ],
- "title": "RECOGNITION HR",
- "type": "Workspace"
+ "title": "RECOGNITION HR"
 }
